@@ -1,0 +1,24 @@
+{
+  "name": "apple-music-twitch-bot",
+  "version": "1.0.0",
+  "description": "Twitch bot for Apple Music playback control via Cider",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "twitch",
+    "apple-music",
+    "cider",
+    "bot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "tmi.js": "^1.8.5",
+    "dotenv": "^16.4.5",
+    "node-fetch": "^3.3.2"
+  }
+}
